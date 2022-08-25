@@ -60,96 +60,95 @@ Start PM2
 
          `sudo apt install python3-pip`
 
-
+![1](https://user-images.githubusercontent.com/111742726/186728298-6f71fe71-a1ca-48e8-8c1a-feea6beb07dd.png)
       
 install Flask
 
           `pip install flask`
   
+![2](https://user-images.githubusercontent.com/111742726/186728365-f86af492-ad87-4615-ab41-a4754272f8de.png)
+
+
 
 ### 2. Buat file Simple App
 
           `sudo nano app.py`
 
-![Ubuntu 64-bit (3)-2022-08-25-16-27-29](https://user-images.githubusercontent.com/111742726/186675720-498e1101-c35e-4767-872a-cafa399d0a74.png)
+![3](https://user-images.githubusercontent.com/111742726/186728426-cbfb0669-7b72-411d-9fc5-42c53dbbe289.png)
     
 Jalankan dengan perintah 
 
            `python3 app.py`
 
-![Ubuntu 64-bit (3)-2022-08-25-16-28-26](https://user-images.githubusercontent.com/111742726/186676068-f73077af-cdd4-461b-95a5-ae275421f431.png)
-
  * Buka di browser dengan port yg disediakan
 
-
-
+![4](https://user-images.githubusercontent.com/111742726/186728503-40343d6f-5d7d-4688-a146-779f817a29c7.png)
 
 ### 3. Konfig PM2
 
            pm2 start app.py --name app --interpreter python3
 
-
+![5](https://user-images.githubusercontent.com/111742726/186728586-df5eb976-a323-496b-affa-15cb217579d1.png)
 
 
 ### 4. Konfig Localtunnel
 
            lt --port 5000
 
+![6](https://user-images.githubusercontent.com/111742726/186728638-748eb57e-1445-41da-834a-8b3e74e61887.png)
+
+* BUka di browser dengan url yg di sediakan
 
 
-
-
-
-
-
-
-
+![7](https://user-images.githubusercontent.com/111742726/186728727-4abca129-513a-43a0-b1a3-171fe5d8650f.png)
 
 ## Golang
 ### 1. Instalasi Golang.
 
            `wget https://golang.org/dl/go1.16.5.linux-amd64.tar.gz && sudo su`
 
-![Ubuntu 64-bit (3)-2022-08-25-16-06-12](https://user-images.githubusercontent.com/111742726/186677333-b290bd82-0de4-4a73-88c4-6ae9a1fd1e10.png)
-
            `rm -rf /usr/local/go && tar -C /usr/local -xzf go1.16.5.linux-amd64.tar.gz && exit`
 
-![Ubuntu 64-bit (3)-2022-08-25-16-06-12](https://user-images.githubusercontent.com/111742726/186676979-2e65d93a-ae86-4507-8a68-1a51e6e4ea82.png)
+![1](https://user-images.githubusercontent.com/111742726/186729844-d9cee624-3150-4bbf-baa8-5309626c55e5.png)
 
 Masukan dan tambahkan path go pada bashrc
 
-           `sudo nano bashrc`
+           `sudo nano .bashrc`
        
   "export PATH=$PATH:/usr/local/go/bin"
+![2](https://user-images.githubusercontent.com/111742726/186730323-abed7711-f3d1-4803-8f01-1c746dd19270.png)
 
-![Ubuntu 64-bit (3)-2022-08-25-16-07-57](https://user-images.githubusercontent.com/111742726/186678407-b1e1f709-ce51-44bf-9882-d8a7738e1141.png)
 
 Cek version go
 
            `go version`
-   
-![Ubuntu 64-bit (3)-2022-08-25-16-11-11](https://user-images.githubusercontent.com/111742726/186678847-1430c9a9-56f6-43a5-9590-9a48d36ae614.png)
+  
+![3](https://user-images.githubusercontent.com/111742726/186730754-5868f2d9-cb25-468c-b7ba-f2b94669f009.png)
+ 
 
 ## 2. Buat file simple app
 
-           `nano index.go`
+           `nano bolang.go`
 
-![Ubuntu 64-bit (3)-2022-08-25-16-14-26](https://user-images.githubusercontent.com/111742726/186679072-035052cd-6578-42d3-b8a1-e61d652f647c.png)
+![4](https://user-images.githubusercontent.com/111742726/186731097-15718ea9-7373-4d6f-85ce-5abfcfc7de27.png)
 
 jalankan dengan perintah
 
-           `go run index.go`
+           `go run bolang.go`
 
-![Ubuntu 64-bit (3)-2022-08-25-16-14-50](https://user-images.githubusercontent.com/111742726/186679388-4c2637ac-0d64-4088-b3d9-bd1356e8ed72.png)
+![5](https://user-images.githubusercontent.com/111742726/186731537-c317f10d-2f25-4cac-9374-f52faf262255.png)
 
 atau build dengan perintah
 
-           `go build index.go`     
+           `go build bolang.go`
+     
+![6](https://user-images.githubusercontent.com/111742726/186731554-c8483a20-59b8-4661-9a8b-3c16a50e9125.png)
 
-![Ubuntu 64-bit (3)-2022-08-25-16-16-01](https://user-images.githubusercontent.com/111742726/186679685-285c2e5f-a639-4a78-9c9a-13fd971b6039.png)
+### 3. Konfigurasi PM2 
 
+            pm2 start bolang.go
 
-
+![7](https://user-images.githubusercontent.com/111742726/186731836-00aa323f-3e36-4fb6-8f0f-11340acecf67.png)
 
 
 
