@@ -4,20 +4,20 @@
    
  * Cek ip 
 
-    `ip a`
+        `ip a`
 
 ![Ubuntu 64-bit (3)-2022-08-25-15-13-28](https://user-images.githubusercontent.com/111742726/186658441-1b821332-fbdd-46b4-84c4-834976e8ad6c.png)
 
  * Siapkan Ip yang Baru
   _Contoh:_
 
-    `Ip Address : 192.168.100.21
-     Netmask : 255.255.255.0
-     Gateway : 192.168.100.1`
+         `Ip Address : 192.168.100.21
+          Netmask : 255.255.255.0
+          Gateway : 192.168.100.1`
 
  * edit netplan config
 
-    `sudo nano /etc/netplan/00-installer-config.ymal`
+          `sudo nano /etc/netplan/00-installer-config.ymal`
 
 ![Ubuntu 64-bit (3)-2022-08-25-15-17-20](https://user-images.githubusercontent.com/111742726/186659234-2101047b-5054-4b10-8f50-28b813a11931.png)
   
@@ -25,19 +25,19 @@
 
 * Cek ping untuk cek koneksi
 
-    `ping google.com`
+          `ping google.com`
 
 ![Ubuntu 64-bit (3)-2022-08-25-15-18-08](https://user-images.githubusercontent.com/111742726/186659664-43b7f9de-10f8-4c09-a7e0-1bb77078785d.png)
   
 ## Menginstall Web server Apache2
 
- * `sudo apt install apache2`
+          `sudo apt install apache2`
 
 ![Ubuntu 64-bit (3)-2022-08-25-15-27-27](https://user-images.githubusercontent.com/111742726/186662482-22cb4588-59c8-4c58-a6ed-f1d55e0ea9e0.png)
 
  * Cek status Apache2
 
-   `sudo systemctl status apache2`
+          `sudo systemctl status apache2`
 
 ![Ubuntu 64-bit (3)-2022-08-25-15-28-42](https://user-images.githubusercontent.com/111742726/186662859-4a79cec7-e498-4a34-8029-0bbd464a548a.png)
 
@@ -50,20 +50,21 @@
 
  * instalisasi localtunnel
 
-   `sudo apt install curl`
+          `sudo apt install curl`
 
 ![Ubuntu 64-bit (3)-2022-08-25-15-19-43](https://user-images.githubusercontent.com/111742726/186664288-00e16d50-ae7d-4217-a960-d2e7310d4cb4.png)
 
-   `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.1/install.sh | bash`
+          `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.1/install.sh | bash`
 
 ![Ubuntu 64-bit (3)-2022-08-25-15-22-14](https://user-images.githubusercontent.com/111742726/186664542-be63f4c9-1781-4aaf-a471-6dfd25c2a952.png)
 
-   `exec bash`
-   `nvm install 14`
+          `exec bash`
+          
+          `nvm install 14`
 
 ![Ubuntu 64-bit (3)-2022-08-25-15-22-47](https://user-images.githubusercontent.com/111742726/186665386-63d96120-31e5-4d7e-982c-cda99866d2ab.png)
 
-   `npm install -g localtunnel`
+          `npm install -g localtunnel`
 
 ![Ubuntu 64-bit (3)-2022-08-25-15-23-41](https://user-images.githubusercontent.com/111742726/186665632-07f40ccf-0163-4c06-8bee-3f8562116d4b.png)
 
