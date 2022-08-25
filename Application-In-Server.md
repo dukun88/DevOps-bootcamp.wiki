@@ -6,27 +6,51 @@
 
 ![Ubuntu 64-bit (3)-2022-08-25-15-49-57](https://user-images.githubusercontent.com/111742726/186670992-ca06c921-106c-4575-af75-b334a8de6c18.png)
 
-         `npm init -y`
-
-![Ubuntu 64-bit (3)-2022-08-25-15-52-08](https://user-images.githubusercontent.com/111742726/186671199-154dfc03-a76e-4aa4-b86d-be82934c6e45.png)
+        `npm init -y`
 
         `npm install express --save`
 
-![Ubuntu 64-bit (3)-2022-08-25-15-52-43](https://user-images.githubusercontent.com/111742726/186671845-7ebe14a1-495d-40ba-971e-62c78f33e3bd.png)
+![1](https://user-images.githubusercontent.com/111742726/186721828-832b4a92-0c1b-45d1-9fb2-1c6686beb2a4.png)
 
 ### 2. Buat File Simple App
 
        `sudo nano index.js`
 
-![Ubuntu 64-bit (3)-2022-08-25-15-58-48](https://user-images.githubusercontent.com/111742726/186672349-ae754150-45b7-4914-bbef-44964d60c9ca.png)
+![2](https://user-images.githubusercontent.com/111742726/186721915-76a55f2f-405a-42e6-b813-e195261da3ba.png)
 
 Jalankan dengan perintah
 
         `node index.js`
 
 * buka di Browser dengan port yg disediakan 
+
+![3](https://user-images.githubusercontent.com/111742726/186722012-a97f356e-2afe-4d13-b9b1-f96938a9fd2f.png)
        
-![Screenshot 2022-08-25 160048](https://user-images.githubusercontent.com/111742726/186673123-12b3a8ae-3293-4880-ab24-bdc6f2ba2cf2.png)
+### 3. Konfigurasi PM2
+      
+install PM2
+        
+         npm install pm2@latest -g
+
+![4](https://user-images.githubusercontent.com/111742726/186722672-b0e6648c-82b5-4615-89d4-9a8a6a75472a.png)
+
+Start PM2
+
+         pm2 start index.js
+
+![5](https://user-images.githubusercontent.com/111742726/186723104-1d48cd7e-835b-4462-977e-c82b893568a1.png)
+
+## 4. Konfig Localtunnel 
+
+![7](https://user-images.githubusercontent.com/111742726/186723657-4176daba-b940-4920-beb5-c1e136855774.png)
+
+* Buka dibrowser menggunakan url yg tersedia
+
+![6](https://user-images.githubusercontent.com/111742726/186723800-0e59ecdb-f325-4a59-b2b3-312b8e7080d5.png)
+
+
+***
+
 
 ## Python3
 
