@@ -40,7 +40,7 @@ Start PM2
 
 ![5](https://user-images.githubusercontent.com/111742726/186723104-1d48cd7e-835b-4462-977e-c82b893568a1.png)
 
-## 4. Konfig Localtunnel 
+### 4. Konfig Localtunnel 
 
 ![7](https://user-images.githubusercontent.com/111742726/186723657-4176daba-b940-4920-beb5-c1e136855774.png)
 
@@ -60,27 +60,50 @@ Start PM2
 
          `sudo apt install python3-pip`
 
-![Ubuntu 64-bit (3)-2022-08-25-16-20-34](https://user-images.githubusercontent.com/111742726/186674676-c7912777-2a84-4150-a1ad-5e795e55735f.png)
+
       
 install Flask
 
           `pip install flask`
   
-![Ubuntu 64-bit (3)-2022-08-25-16-23-04](https://user-images.githubusercontent.com/111742726/186675251-f92cd6f9-136c-4fbd-ac38-28ae83b91ebd.png)
 
 ### 2. Buat file Simple App
 
-          `sudo nano index.py`
+          `sudo nano app.py`
 
 ![Ubuntu 64-bit (3)-2022-08-25-16-27-29](https://user-images.githubusercontent.com/111742726/186675720-498e1101-c35e-4767-872a-cafa399d0a74.png)
     
 Jalankan dengan perintah 
 
-           `python3 index.py`
+           `python3 app.py`
 
 ![Ubuntu 64-bit (3)-2022-08-25-16-28-26](https://user-images.githubusercontent.com/111742726/186676068-f73077af-cdd4-461b-95a5-ae275421f431.png)
 
  * Buka di browser dengan port yg disediakan
+
+
+
+
+### 3. Konfig PM2
+
+           pm2 start app.py --name app --interpreter python3
+
+
+
+
+### 4. Konfig Localtunnel
+
+           lt --port 5000
+
+
+
+
+
+
+
+
+
+
 
 ## Golang
 ### 1. Instalasi Golang.
