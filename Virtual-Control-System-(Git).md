@@ -40,6 +40,9 @@
 
             git remote add origin 
 
+
+## Development
+
 * Buat dan masuk ke brach development
 
             git branch -m development
@@ -52,4 +55,4 @@
 
             git status
 
-* 
+## Stagging
