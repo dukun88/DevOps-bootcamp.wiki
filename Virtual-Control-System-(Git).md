@@ -334,3 +334,177 @@
 ![4](https://user-images.githubusercontent.com/111742726/186909675-1152a618-c6b1-436a-b0f5-fb5a19f2ce3c.png)
 
 
+# Golang On Github
+
+* Buat Repo baru di [Github](github.com)
+
+![1](https://user-images.githubusercontent.com/111742726/186930814-645d9f3c-b3bd-4a15-990a-b2d5879ffe7e.png)
+
+* Buat folder untuk golang projects
+
+            mkdir golangku
+
+            cd golangku
+
+* Instal Golang
+
+            wget https://golang.org/dl/go1.16.5.linux-amd64.tar.gz && sudo su
+
+            rm -rf /usr/local/go && tar -C /usr/local -xzf go1.16.5.linux-amd64.tar.gz && exit
+
+![2](https://user-images.githubusercontent.com/111742726/186931459-ac290453-9e3a-4dd1-aeb8-a856fb848d37.png)
+
+* Masukan path go
+
+            sudo nano .bashrc
+
+            export PATH=$PATH:/usr/local/go/bin
+
+![3](https://user-images.githubusercontent.com/111742726/186931807-a12beabf-ce02-4ed0-9ca1-03de283f11d8.png)
+
+* Buat file app.go
+
+            sudo nano app.go
+
+![4](https://user-images.githubusercontent.com/111742726/186932061-987f94bd-1fc0-46ad-b24d-04919948bd47.png)
+
+* Konfigurasi Github
+
+            git config --global user.name "dukun88"
+            git config --global user.email "dimasalfredo68@gmail.com"
+
+* Inisialisasi Github
+
+           git init
+
+![5](https://user-images.githubusercontent.com/111742726/186932288-0f7d8eb2-1867-41b5-869a-80730957fe87.png)
+
+* Tambahkan Note ke dalam README.md
+
+            echo "Python simple app" >> README.md
+
+* Stage semua file 
+
+            git add .
+
+* Commit dengan pesan 
+
+            git commit -m "File Development" 
+
+![6](https://user-images.githubusercontent.com/111742726/186932589-fe13d49e-a17a-4eea-9ee7-bb1d92c66fc9.png)
+
+* Remote ke akun github
+
+            git remote add origin git@github.com:dukun88/pythonApp.git
+ 
+* install lfs untuk push file besar
+
+           sudo apt install git-lfs
+
+![m](https://user-images.githubusercontent.com/111742726/186934305-2b29dad6-30c7-4aac-819d-cdf610022899.png)
+
+## Development
+
+* Buat dan masuk brach development
+
+            git branch development
+
+* Track file besar
+
+            git lfs migrate info
+
+            git lfs migrate import --include="*.gz"
+
+
+![m](https://user-images.githubusercontent.com/111742726/186935719-f466772f-ce9a-4445-a77b-d966867a2a29.png)
+
+
+* Push ke branch development
+
+            git push origin development 
+
+* Cek status git
+
+            git status
+
+![c](https://user-images.githubusercontent.com/111742726/186936790-62cf5237-4a30-4102-a1d7-229c787681a7.png)
+
+![c](https://user-images.githubusercontent.com/111742726/186937999-4b71ce28-4112-4021-be9a-e7c59a06b64a.png)
+
+## Staging
+
+* Edit file app.go
+
+     sudo nano app.go
+
+![m](https://user-images.githubusercontent.com/111742726/186938614-174c8328-408d-4bc9-9ac6-96c4985fdf76.png)
+
+* Buat branch Staging
+
+     git branch staging
+
+* Stage semua file
+
+     git add .
+
+* Commit dengan pesan 
+
+     git commit -m "File Staging"
+
+* push ke branch staging
+
+     git push origin staging
+
+* cek status git
+
+     git status
+
+![g](https://user-images.githubusercontent.com/111742726/186939429-7249cf24-cc2e-4ec6-8baf-2e30052205a0.png)
+
+* lihat list branch
+
+     git branch -a
+
+![x](https://user-images.githubusercontent.com/111742726/186939670-b2d5cd23-31df-4e5e-a784-8efa93226f40.png)
+
+![cc](https://user-images.githubusercontent.com/111742726/186940165-7e7bdeb9-297c-4e3a-931b-1eccc507eb22.png)
+
+## Production
+
+* Edit file app.go
+
+     sudo nano app.go
+
+![h](https://user-images.githubusercontent.com/111742726/186940542-238762a0-457d-4621-8838-60820a1b870d.png)
+
+* Buat branch production
+
+     git branch production
+
+* Stage semua file
+
+     git add .
+* Commit dengan pesan 
+
+     git commit -m "File Production"
+
+* push ke branch production
+
+     git push origin production
+
+* cek status git
+
+     git status
+
+![z](https://user-images.githubusercontent.com/111742726/186941631-55c72f31-e97e-4ea4-8127-5a4224d4216f.png)
+
+* lihat list branch
+
+     git branch -a
+
+![e](https://user-images.githubusercontent.com/111742726/186942107-8401e441-d358-46d2-8d50-9c8afb5b5d1e.png)
+
+
+![d](https://user-images.githubusercontent.com/111742726/186942243-34dae1b0-847d-4b6e-92ae-4da55e410f05.png)
+
+
