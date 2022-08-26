@@ -20,7 +20,7 @@
 
 * install ExpressJs
 
-     npm install express --save
+            npm install express --save
 
 ![00](https://user-images.githubusercontent.com/111742726/186886722-48e2c555-75d7-421d-b95d-8f94a381f550.png)
 
@@ -78,7 +78,8 @@
 
 ![8](https://user-images.githubusercontent.com/111742726/186888641-7dc67da9-d87b-4730-b9b6-5217ff29046f.png)
 
-![9](https://user-images.githubusercontent.com/111742726/186888657-5b69c263-bd05-4aae-b981-bc305775fc60.png)
+![2022-08-26_14-32](https://user-images.githubusercontent.com/111742726/186928558-f59131fd-003d-4e5f-9cc8-672b250c716a.png)
+
 
 
 
@@ -100,6 +101,10 @@
 * Stage semua file
 
      git add .
+
+* Commit dengan pesan
+
+     git commit -m "File staging"
 
 * push ke branch staging
 
@@ -135,6 +140,10 @@
 * Stage semua file
 
      git add .
+
+* Commit dengan pesan
+
+     git commit -m "File production"
 
 * push ke branch production
 
@@ -323,3 +332,5 @@
 ![3](https://user-images.githubusercontent.com/111742726/186909580-ff1f27a9-4c82-47b4-9f72-f727eb7046a5.png)
 
 ![4](https://user-images.githubusercontent.com/111742726/186909675-1152a618-c6b1-436a-b0f5-fb5a19f2ce3c.png)
+
+
