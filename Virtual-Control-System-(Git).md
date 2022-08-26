@@ -48,3 +48,8 @@
 
             git push origin development 
 
+* Cek status git
+
+            git status
+
+* 
