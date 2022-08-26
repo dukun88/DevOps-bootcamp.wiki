@@ -43,7 +43,7 @@
 
 ## Development
 
-* Buat dan masuk ke brach development
+* Buat dan masuk brach development
 
             git branch -m development
 
@@ -55,4 +55,6 @@
 
             git status
 
-## Stagging
+## Staging
+
+* Buat branch Staging
