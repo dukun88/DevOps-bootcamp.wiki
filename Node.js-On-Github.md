@@ -3,7 +3,11 @@
 
 * Buat folder untuk Nodejs projects
 
-            mkdir simple-app-nodejs-dw
+            mkdir simple-app-nodejs-dw && cd
+
+* Masuk ke gitbash shell
+ 
+            ssh git@accountname.beanstalkapp.com
          
 * Buat file app.js
 
@@ -14,4 +18,6 @@
             git init
 
 * Tambahkan Note ke dalam README.md
+
+            echo 
 
