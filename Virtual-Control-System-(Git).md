@@ -38,7 +38,8 @@
 
 * Inisialisasi Github
 
-            git init
+           git init
+
 ![5](https://user-images.githubusercontent.com/111742726/186887764-06881c53-edf1-43eb-b8b5-f4adbdb6c657.png)
 
 * Tambahkan Note ke dalam README.md
@@ -57,7 +58,7 @@
 
 * Remote ke akun github
 
-            git remote add origin 
+            git remote add origin git@github.com:dukun88/app-nodejs.git
 
 ![7](https://user-images.githubusercontent.com/111742726/186888542-bc7e3e8a-4697-4779-9632-ec165ad37cd1.png)
 
