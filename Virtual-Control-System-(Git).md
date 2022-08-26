@@ -1,3 +1,5 @@
+# Node.js On Github
+
 
 * Buat Repo baru di [Github](github.com)
 
@@ -26,5 +28,23 @@
 
             echo "Nodejs simple app" >> README.md
 
-* 
+* Stage semua file 
+   
+            git add .
+
+* Commit dengan pesan 
+ 
+            git commit -m "File Development" 
+
+* Remote ke akun github
+
+            git remote add origin 
+
+* Buat dan masuk ke brach development
+
+            git branch -m development
+
+* Push ke branch development
+
+            git push origin development 
 
