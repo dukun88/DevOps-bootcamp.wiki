@@ -1,4 +1,4 @@
-# Virtual Control System
+# Version Control System
 
 ![image](https://user-images.githubusercontent.com/111742726/187014844-e9d02a19-7696-413b-abfb-50ac01e0b9e9.png)
 
