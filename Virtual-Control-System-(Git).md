@@ -103,35 +103,35 @@
 
 * Edit file app.js
 
-     sudo nano app.js
+          sudo nano app.js
 
 ![1](https://user-images.githubusercontent.com/111742726/186889916-fefa01d8-e77b-4abb-be80-5c9ea1cc6f40.png)
 
 * Buat branch Staging
 
-     git branch staging
+          git branch staging
 
 * Stage semua file
 
-     git add .
+          git add .
 
 * Commit dengan pesan
 
-     git commit -m "File staging"
+          git commit -m "File staging"
 
 * push ke branch staging
 
-     git push origin staging
+          git push origin staging
 
 * cek status git
 
-     git status
+          git status
 
 ![10](https://user-images.githubusercontent.com/111742726/186890601-c82dfbac-5cd2-42c0-a74f-9ecc9084f3a9.png)
 
 * lihat list branch
 
-     git branch -a
+          git branch -a
 
 ![11](https://user-images.githubusercontent.com/111742726/186890942-fa0a1879-5383-48ff-9546-2c1c601b8605.png)
 ![12](https://user-images.githubusercontent.com/111742726/186891125-b0639b04-df3c-4372-aef5-8d66dca5d6e5.png)
@@ -142,35 +142,35 @@
 
 * Edit file app.js
 
-     sudo nano app.js
+          sudo nano app.js
 
 ![1](https://user-images.githubusercontent.com/111742726/186891793-3ea11d26-03fc-47be-9e16-804285119d5c.png)
 
 * Buat branch production
 
-     git branch production
+          git branch production
 
 * Stage semua file
 
-     git add .
-
+          git add .
+  
 * Commit dengan pesan
 
-     git commit -m "File production"
+          git commit -m "File production"
 
 * push ke branch production
 
-     git push origin production
+          git push origin production
 
 * cek status git
 
-     git status
-
+          git status
+ 
 ![2](https://user-images.githubusercontent.com/111742726/186892134-8f4ab573-63f6-48ab-9bd1-23bc0da0f833.png)
 
 * lihat list branch
 
-     git branch -a
+         git branch -a
 
 ![3](https://user-images.githubusercontent.com/111742726/186892238-67afa31b-0ada-46c3-9dfe-c535471b9cd1.png)
 
@@ -178,7 +178,7 @@
 
 * masuk ke branch production
 
-     git chekout production
+         git chekout production
 
 ![5](https://user-images.githubusercontent.com/111742726/186892848-0a7e7aad-e8b0-463e-af18-e1ba77d01a97.png)
 
@@ -271,35 +271,36 @@
 
 * Edit file app.py
 
-     sudo nano app.py
+          sudo nano app.py
 
 ![11](https://user-images.githubusercontent.com/111742726/186907406-cf91fd96-6ae2-4b70-be1a-34987181f14a.png)
 
 * Buat branch Staging
 
-     git branch staging
+         git branch staging
 
 * Stage semua file
 
-     git add .
+         git add .
 
 * Commit dengan pesan
 
-    git commit -m "File Staging"
+         git commit -m "File Staging"
 
 * push ke branch staging
 
-     git push origin staging
+         git push origin staging
 
 * cek status git
 
-     git status
+         git status
 
 ![12](https://user-images.githubusercontent.com/111742726/186908074-1387bc93-7d8f-47e2-be11-098df8594c6b.png)
 
 * lihat list branch
 
-     git branch -a
+         git branch -a
+
 ![13](https://user-images.githubusercontent.com/111742726/186908394-6f33559a-3d5a-4a01-b595-522f54d4dc36.png)
 
 ![14](https://user-images.githubusercontent.com/111742726/186908418-30614f25-0302-4335-b910-8724e3539de5.png)
@@ -308,39 +309,39 @@
 
 * Edit file app.py
 
-     sudo nano app.py
+          sudo nano app.py
 
 ![1](https://user-images.githubusercontent.com/111742726/186910702-3e13c58e-e295-41a6-8c61-d7303da98ca6.png)
 
 * Buat branch production
 
-     git branch production
+          git branch production
 
 * Stage semua file
 
-     git add .
+          git add .
 
 * Commit dengan pesan 
 
-     git commit -m "File Production"
+          git commit -m "File Production"
 
 * push ke branch production
 
-     git push origin production
+          git push origin production
 
 * cek status git
 
-     git status
+          git status
 
 ![2](https://user-images.githubusercontent.com/111742726/186909329-7ba4977a-fe7a-4644-b6ae-dbf756ff962c.png)
 
 * lihat list branch
 
-     git branch -a
+        git branch -a
 
 * masuk ke branch production
 
-     git chekout production
+        git chekout production
 
 ![3](https://user-images.githubusercontent.com/111742726/186909580-ff1f27a9-4c82-47b4-9f72-f727eb7046a5.png)
 
@@ -448,35 +449,35 @@
 
 * Edit file app.go
 
-     sudo nano app.go
+          sudo nano app.go
 
 ![m](https://user-images.githubusercontent.com/111742726/186938614-174c8328-408d-4bc9-9ac6-96c4985fdf76.png)
 
 * Buat branch Staging
 
-     git branch staging
+          git branch staging
 
 * Stage semua file
 
-     git add .
+         git add .
 
 * Commit dengan pesan 
 
-     git commit -m "File Staging"
+         git commit -m "File Staging"
 
 * push ke branch staging
 
-     git push origin staging
+         git push origin staging
 
 * cek status git
 
-     git status
-
+         git status
+  
 ![g](https://user-images.githubusercontent.com/111742726/186939429-7249cf24-cc2e-4ec6-8baf-2e30052205a0.png)
 
 * lihat list branch
 
-     git branch -a
+         git branch -a
 
 ![x](https://user-images.githubusercontent.com/111742726/186939670-b2d5cd23-31df-4e5e-a784-8efa93226f40.png)
 
@@ -486,28 +487,29 @@
 
 * Edit file app.go
 
-     sudo nano app.go
+         sudo nano app.go
 
 ![h](https://user-images.githubusercontent.com/111742726/186940542-238762a0-457d-4621-8838-60820a1b870d.png)
 
 * Buat branch production
 
-     git branch production
+         git branch production
 
 * Stage semua file
 
-     git add .
+         git add .
+
 * Commit dengan pesan 
 
-     git commit -m "File Production"
+         git commit -m "File Production"
 
 * push ke branch production
 
-     git push origin production
+         git push origin production
 
 * cek status git
 
-     git status
+         git status
 
 ![z](https://user-images.githubusercontent.com/111742726/186941631-55c72f31-e97e-4ea4-8127-5a4224d4216f.png)
 
