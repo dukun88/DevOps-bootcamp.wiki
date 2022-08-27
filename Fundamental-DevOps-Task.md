@@ -1,3 +1,8 @@
+# DevOps 
+
+![image](https://user-images.githubusercontent.com/111742726/187012968-31394181-3ba7-4fb5-8ef6-be05a6827b49.png)
+
+
 # INSTALL UBUNTU SERVER DI VIRTUAL BOX
 ## 1. Install VirtualBox di Linux (Ubuntu 20.04)
 * Buka terminal dan update repository
