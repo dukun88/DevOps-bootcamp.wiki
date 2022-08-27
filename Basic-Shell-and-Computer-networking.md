@@ -18,8 +18,6 @@
 
         `ip a`
 
-![Ubuntu 64-bit (3)-2022-08-25-15-13-28](https://user-images.githubusercontent.com/111742726/186658441-1b821332-fbdd-46b4-84c4-834976e8ad6c.png)
-
  * Siapkan Ip yang Baru
   _Contoh:_
 
