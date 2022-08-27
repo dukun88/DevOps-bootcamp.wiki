@@ -1,3 +1,15 @@
+# Computer network
+* Cliet-Server
+<img width="411" alt="image" src="https://user-images.githubusercontent.com/111742726/187013697-a38896c2-58e7-44ef-bc84-71058890a178.png">
+
+*Peer-peer
+
+<img width="294" alt="image" src="https://user-images.githubusercontent.com/111742726/187013700-ee41a9e0-1345-4077-a0c1-f062032b9645.png">
+
+# Shell linux
+
+[Linux Command Shell](https://www.javatpoint.com/linux-commands)
+
 # Mengganti IP, Menginstal Web Server Aphace2 dan konfgurasi localtunnel.
 ## Mengganti IP
  * Masuk ke server yang sudah kita buat
