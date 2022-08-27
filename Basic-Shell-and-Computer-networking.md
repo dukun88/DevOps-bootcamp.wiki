@@ -29,8 +29,8 @@
 
           `sudo nano /etc/netplan/00-installer-config.ymal`
 
-![Ubuntu 64-bit (3)-2022-08-25-15-17-20](https://user-images.githubusercontent.com/111742726/186659234-2101047b-5054-4b10-8f50-28b813a11931.png)
-  
+![186659234-2101047b-5054-4b10-8f50-28b813a11931](https://user-images.githubusercontent.com/111742726/187040594-54fe1827-e43e-4f75-92dc-3b474514d21c.png)
+
  exit dan save.
 
 * Cek ping untuk cek koneksi
