@@ -9,6 +9,7 @@
 
 ![x](https://user-images.githubusercontent.com/111742726/187216670-9187d3d4-ec37-4439-b3dc-a9c4c10a7235.png)
 
+[CLOUDFLARE](cloudflare.com)
 
 # Set-up CI/CD Sederhana Dengan Cloudflare pages
 
