@@ -1,9 +1,21 @@
 # CI/CD (Continuous integration, Continuous Deployment)
 
 * Github Actions
-* GitLab CI/CD
+
+![n](https://user-images.githubusercontent.com/111742726/187220759-f1817e62-4efc-451b-a0dc-1f4316a8f8e2.png)
+
+* GitLab CI
+
+![n2](https://user-images.githubusercontent.com/111742726/187220791-b3eeb043-3a98-401b-8d94-54e5ab05194a.png)
+/CD
+
 * Bitbucket Bamboo
+
+<img width="411" alt="n3" src="https://user-images.githubusercontent.com/111742726/187220852-3671a154-39ed-47a0-9e41-5b2c0ba012d9.png">
+
 * Jenkins
+
+![n4](https://user-images.githubusercontent.com/111742726/187220916-56710d97-c865-4d9d-a775-a7a353be0c97.jpg)
 
 # Cloudflare pages
 
