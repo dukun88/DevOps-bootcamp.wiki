@@ -4,10 +4,9 @@
 
 ![n](https://user-images.githubusercontent.com/111742726/187220759-f1817e62-4efc-451b-a0dc-1f4316a8f8e2.png)
 
-* GitLab CI
+* GitLab CI/CD
 
 ![n2](https://user-images.githubusercontent.com/111742726/187220791-b3eeb043-3a98-401b-8d94-54e5ab05194a.png)
-/CD
 
 * Bitbucket Bamboo
 
