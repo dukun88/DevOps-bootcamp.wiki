@@ -1,6 +1,6 @@
 # Terminal
 
-![image](https://user-images.githubusercontent.com/111742726/187425144-7e3ad4f8-9c1c-45af-92a3-54079cdfe0f8.png)
+![image](https://user-images.githubusercontent.com/111742726/187425144-7e3ad4f8-9c1c-45af-92a3-54079cdfe0f8.png = 250x250)
 
 
 ## Bash (Bourne Again Shell)
