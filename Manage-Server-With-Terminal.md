@@ -27,15 +27,15 @@
 
 ### 2. sed
 
-          sed -i 's/Hello/Holla/g' file3
+          sed -i 's/red/blue/g' file3
 
 ### 3. grep
 
-          grep Dumbways file3
+          grep blue file3
 
-          grep -c Dumbways file3
+          grep -c blue file3
 
-          grep Dumbways *
+          grep blue *
 
 ### 4. sort
 
@@ -45,9 +45,9 @@
 
 ### 5. echo
 
-          echo "Hello Dumbways!"
+          echo "MPL is blue"
 
-          echo "Hello Dumbways!" >> file3
+          echo "MPL is blue" >> file3
 
           echo "Replace semua data" > file5
 
@@ -81,7 +81,14 @@
 
 ### 3. lsof
 
-![lsof](https://user-images.githubusercontent.com/111742726/187421435-ea16ba09-fb57-43f5-b59c-e46164fd9436.png)
+        lsof -u (your-user)
+
+![lsof](https://user-images.githubusercontent.com/111742726/187436623-3fbdca75-106d-4515-b5ea-a16f871f8a8a.png)
+
+        lsof -i :80
+
+![ls4](https://user-images.githubusercontent.com/111742726/187437039-aaba543d-de86-4724-957a-545e050db87f.png)
+
 
 ### 4. ps
 
