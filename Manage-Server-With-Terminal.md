@@ -7,17 +7,17 @@
 
 ## Text Editor
 
-1. Nano
+### 1. Nano
 
 ![image](https://user-images.githubusercontent.com/111742726/187423325-cdc16f85-bde1-4003-89f0-39673969932c.png)
 
-2. Vim
+### 2. Vim
 
 ![image](https://user-images.githubusercontent.com/111742726/187417369-83a98a71-caa1-45d5-9b82-d39c944c263d.png)
 
 ## Text Manipulation
 
-1. cat
+### 1. cat
 
           cat (file-name)
 
@@ -25,11 +25,11 @@
 
           cat file1 file2 > file3
 
-2. sed
+### 2. sed
 
           sed -i 's/Hello/Holla/g' file3
 
-3. grep
+### 3. grep
 
           grep Dumbways file3
 
@@ -37,13 +37,13 @@
 
           grep Dumbways *
 
-4. sort
+### 4. sort
 
           sort file4
 
           sort -r file4
 
-5. echo
+### 5. echo
 
           echo "Hello Dumbways!"
 
@@ -53,13 +53,13 @@
 
 ## Monitoring
        
-1. htop
+### 1. htop
   
-install
+* install
        
           sudo apt install htop -y
 
-menjalankan
+* menjalankan
 
           htop
 
@@ -67,29 +67,29 @@ menjalankan
 ![htop](https://user-images.githubusercontent.com/111742726/187420342-cb793afa-1577-4d50-99eb-5bac4af7abef.png)
 
 
-2. nmon
+### 2. nmon
 
-install
+* install
 
         sudo apt install nmon
 
-menjalankan
+* Menjalankan
 
         nmon
 
 ![nmon](https://user-images.githubusercontent.com/111742726/187421461-700ede73-8119-4659-8632-9d5d61e5e78c.png)
 
-3. lsof
+### 3. lsof
 
 ![lsof](https://user-images.githubusercontent.com/111742726/187421435-ea16ba09-fb57-43f5-b59c-e46164fd9436.png)
 
-4. ps
+### 4. ps
 
-menampilkan proses pada user 
+* Menampilkan proses pada user 
 
          ps -f -u (your-user)
 
-menampilkan proses lengkap
+* Menampilkan proses lengkap
 
          ps -aux
 
