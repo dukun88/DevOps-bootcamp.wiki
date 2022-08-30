@@ -17,9 +17,6 @@
 
 ## Text Manipulation
 
-![image](https://user-images.githubusercontent.com/111742726/187424888-848038b6-1c69-4029-b581-d99209b75629.png)
-
-
 1. cat
 
           cat (file-name)
