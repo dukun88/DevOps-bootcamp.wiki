@@ -107,6 +107,8 @@
 
 ![image](https://user-images.githubusercontent.com/111742726/187425360-32dad0ce-c1ae-4c7c-a1fc-d830dd548189.png)
 
+* IPtables
+
 * UFW (uncomplicated Firewall)
 
 # File Bash Sederhana
