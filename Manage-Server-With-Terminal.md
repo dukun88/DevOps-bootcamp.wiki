@@ -1,6 +1,7 @@
 # Terminal
 
-![xx](https://user-images.githubusercontent.com/111742726/187416212-4bd476d6-bac1-4e93-be4d-4cc6e34defd9.png)
+![image](https://user-images.githubusercontent.com/111742726/187423181-86a1b409-7ccc-4396-9cae-8aaafc8e8bd2.png)
+
 
 ## Bash (Bourne Again Shell)
 
@@ -8,7 +9,7 @@
 
 1. Nano
 
-![image](https://user-images.githubusercontent.com/111742726/187417507-6ebf6bd1-25e9-46ff-9e6e-9e61e9a75b2b.png)
+![image](https://user-images.githubusercontent.com/111742726/187423325-cdc16f85-bde1-4003-89f0-39673969932c.png)
 
 2. Vim
 
