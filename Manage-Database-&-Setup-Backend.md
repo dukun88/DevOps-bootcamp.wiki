@@ -71,7 +71,7 @@
 
 ![10](https://user-images.githubusercontent.com/111742726/189177787-246a8fac-7fec-408f-82f4-778760f17093.png)
 
-[Doc] (https://exerror.com/failed-error-set-password-has-no-significance-for-user-rootlocalhost-as-the-authentication-method-used-doesnt-store-authentication-data-in-the-mysql-server/)
+[Doc](https://exerror.com/failed-error-set-password-has-no-significance-for-user-rootlocalhost-as-the-authentication-method-used-doesnt-store-authentication-data-in-the-mysql-server/)
 
        sudo mysql_secure_instalation
 
