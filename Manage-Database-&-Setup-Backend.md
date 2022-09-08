@@ -106,7 +106,7 @@
 
 ![22](https://user-images.githubusercontent.com/111742726/189181223-9d07060d-f1bb-4e4d-86c9-3ae0ba86521e.png)
 
-## 4. Setup Backend (Sequilize)
+# Setup Backend (Sequilize)
 
 ![16](https://user-images.githubusercontent.com/111742726/189181538-78c261e0-1709-4613-a176-bfb5e3803dc0.png)
 
@@ -152,7 +152,7 @@
 
 ![27](https://user-images.githubusercontent.com/111742726/189183432-2808bef1-20c2-4fcc-a465-cf00d4d86a6c.png)
 
-## 5. SSL Certbot
+# SSL Certbot
 
 * Reverse Proxy
 
@@ -184,7 +184,7 @@
 ![33](https://user-images.githubusercontent.com/111742726/189186571-d137938a-74cb-42f5-894d-9f102cce2f31.png)
 ![34](https://user-images.githubusercontent.com/111742726/189186630-6f2fecfb-6033-4033-bb42-e158737e2680.png)
 
-## 6. Integrasi Frontend & Backend
+# Integrasi Frontend & Backend
 
          ssh user@ip-ServerApp
          cd frontend
