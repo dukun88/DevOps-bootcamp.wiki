@@ -1,3 +1,10 @@
+<img width="600" alt="d" src="https://user-images.githubusercontent.com/111742726/189946226-61896e5d-d148-48e3-bd58-2e7c1839acf7.png">
+
+
+# Cara kerja Docker 
+
+<img width="600" alt="d" src="https://user-images.githubusercontent.com/111742726/189945938-9a28b02f-1493-4023-957a-aab53428ac84.png">
+
 # Bash install Docker
 
 * Buat file
