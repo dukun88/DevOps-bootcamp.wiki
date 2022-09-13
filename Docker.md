@@ -13,6 +13,11 @@
 * jalankan
 
        ./docker.sh
+
+* Ubah user mod
+
+        sudo usermod -aG docker user
+
      
 # Setup Frontend
 
