@@ -1,5 +1,6 @@
 <img width="600" alt="d" src="https://user-images.githubusercontent.com/111742726/189946226-61896e5d-d148-48e3-bd58-2e7c1839acf7.png">
 
+[Website Docker](https://www.docker.com/)
 
 # Cara kerja Docker 
 
@@ -26,7 +27,9 @@
         sudo usermod -aG docker user
 
      
-# Setup Frontend
+# Setup Frontend and Backend
+
+## Frontend
 
 * Clone dan masuk ke repo
 
@@ -51,7 +54,7 @@
 
 ![3](https://user-images.githubusercontent.com/111742726/189718516-55ae0c53-d7b3-46c9-b424-b0a4b128fc43.png)
 
-# Setup Backend
+## Backend
 
 * Clone dan masuk ke repo
 
@@ -77,7 +80,9 @@
 ![df de](https://user-images.githubusercontent.com/111742726/189936646-24b4a2ce-ef08-4993-a250-6e7f63fc6b01.png)
 
 
-# Docker Compose Mysql 
+# Docker Compose 
+
+## MySql 
 
 * Buat file docker-compose
 
@@ -104,7 +109,7 @@
       
 ![cek data base](https://user-images.githubusercontent.com/111742726/189934611-21423ff6-8317-4680-8d9d-fe819dc5f068.png)
 
-# Docker Compose Frontend-Backend
+## Frontend-Backend
 
 * Buat file docker-compose
 
