@@ -26,11 +26,11 @@
       git clone https://github.com/dumbwaysdev/housy-frontend.git
       cd housy-frontend/
 
-![2](https://user-images.githubusercontent.com/111742726/189718268-023d89b9-892e-4ae0-bde6-921b13aa4c25.png)
-
 * Baca ketentuan 
 
       cat README.md
+
+![,l,](https://user-images.githubusercontent.com/111742726/189931520-5be8675e-99fc-48f0-928d-27a707cb2c53.png)
 
 * Edit file api.js
 
@@ -44,27 +44,79 @@
 
 ![3](https://user-images.githubusercontent.com/111742726/189718516-55ae0c53-d7b3-46c9-b424-b0a4b128fc43.png)
 
-* Build Docker images
+# Setup Backend
 
-       docker build -t grup3/housyfe:v1
+* Clone dan masuk ke repo
 
-* Cek Docker images
+      git clone https://github.com/dumbwaysdev/housy-backend.git
+      cd housy-backend/
 
-       docker images
+* Baca ketentuan 
 
- # Docker Compose Frontend-Backend
+      cat Readme.md
+
+![redme be](https://user-images.githubusercontent.com/111742726/189935795-fbe56234-0b33-41fa-b7d8-67f8dd46af71.png)
+
+* Edit file config.json
+
+      sudo nano config/config.json
+
+![configjson](https://user-images.githubusercontent.com/111742726/189936166-3e64a565-5042-482e-aa30-c811cc9c2a17.png)
+
+* Buat Dockerfile
+ 
+      sudo nano Dockerfile
+
+![df de](https://user-images.githubusercontent.com/111742726/189936646-24b4a2ce-ef08-4993-a250-6e7f63fc6b01.png)
+
+
+# Docker Compose Mysql 
+
+* Buat file docker-compose
+
+      sudo nano mysql.yaml 
+
+![mysql compose](https://user-images.githubusercontent.com/111742726/189932290-5364c79b-6205-4217-bbc2-1e3fb5f3537a.png)
+
+* Jalankan dengan perintah
+
+      docker compose -f mysql.yaml up -d
+
+![buat jalanin mysql](https://user-images.githubusercontent.com/111742726/189932690-4e4118af-584c-4cbf-9035-35a6a6bccaae.png)
+
+* Masuk ke mysql
+
+      docker exec -it grup3-mysql-1 /bin/bash
+      mysql -u housy -p
+
+![masuk ke sql](https://user-images.githubusercontent.com/111742726/189934460-8ce0fb23-35a9-478f-81bf-87d44b15de2e.png)
+
+* Cek database
+
+      show databases;
+      
+![cek data base](https://user-images.githubusercontent.com/111742726/189934611-21423ff6-8317-4680-8d9d-fe819dc5f068.png)
+
+# Docker Compose Frontend-Backend
 
 * Buat file docker-compose
 
         sudo nano docker-compose.yaml
 
-![dockercomposse](https://user-images.githubusercontent.com/111742726/189719260-a9be3b77-d16a-4787-ba75-dffe8705c4bc.png)
+![fe be compose](https://user-images.githubusercontent.com/111742726/189938004-45cbc707-6610-4206-a232-449a063c46d5.png)
 
 * Jalankan docker compose
 
         docker compose up -d
 
 ![dockercomposse2](https://user-images.githubusercontent.com/111742726/189719510-ab5f3262-b458-4e25-93a9-6cc953860836.png)
+
+* Cek images dan Container Docker
+
+        docker images
+        docker ps -a
+
+![cek n ricek](https://user-images.githubusercontent.com/111742726/189938537-cac50767-ad19-4946-95a1-ca5cb2ee8731.png)
 
 # Reverse Proxy
 
@@ -98,8 +150,24 @@
 
 * Buka di browser dengan domain reverse proxy
 
+### Backend 
 
+![be](https://user-images.githubusercontent.com/111742726/189939526-de708e0c-f7bb-4189-b60c-3688f6cd6ed0.png)
 
+### Frontend
 
+![fe](https://user-images.githubusercontent.com/111742726/189942263-197fb133-88fb-4b99-a6f3-aba5d2f0401c.png)
 
+## Coba lakukan Sign Up dan Sign In
 
+* Sign up
+
+![0](https://user-images.githubusercontent.com/111742726/189943278-86dc1a83-83e3-4162-a40c-5d17a9a8d28f.png)
+
+![profile](https://user-images.githubusercontent.com/111742726/189943988-b9db860d-d257-4973-a37b-b81df33bc346.png)
+
+* Sign In
+
+![login](https://user-images.githubusercontent.com/111742726/189944120-f2f016db-44ae-4a7a-be75-dafdc57a4066.png)
+
+![das](https://user-images.githubusercontent.com/111742726/189944164-ab911661-afe4-40c1-a30e-e92f3bb28c75.png)
