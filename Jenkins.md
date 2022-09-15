@@ -91,5 +91,70 @@
 
 * Isi dengan username dan key ssh private kalian
 
+![045](https://user-images.githubusercontent.com/111742726/190460829-3751a70e-b034-4e6b-b16c-7877bca4ee02.png)
+
+![05](https://user-images.githubusercontent.com/111742726/190460856-989721e7-c748-4f9f-ab75-2635927bdc02.png)
+
+![046](https://user-images.githubusercontent.com/111742726/190460841-69311751-169a-47b1-826a-ccbd7cf6acd6.png)
+
 # Menbuat script
+
+* Masuk Ke Server App
+
+           ssh user@ip-serverapp
+
+## Frontend
+ 
+           cd <dirFrontend>
+           sudo nano Jenkinsfile
+
+![08](https://user-images.githubusercontent.com/111742726/190477548-2ab4c600-2566-4ed5-b3fa-d28834bb1cfd.png)
+
+* Remote ke repo yg akan kita build dijenkins
+
+           git remote set-url origin <url repo>
+          
+           git add .
+
+           git commit -m "create jenkinsfile"
+
+           git push origin master
+
+![07](https://user-images.githubusercontent.com/111742726/190472939-62bf0567-bc2e-4473-9b7b-da272c252acf.png)
+
+## Backend
+
+           cd <dirBackend>
+           sudo nano Jenkinsfile
+
+![06](https://user-images.githubusercontent.com/111742726/190462201-1a2559d7-e57e-4c45-b724-eafffab4da92.png)
+
+* Remote ke repo yg akan kita build dijenkins
+
+           git remote set-url origin <url repo>
+          
+           git add .
+
+           git commit -m "create jenkinsfile"
+
+![07](https://user-images.githubusercontent.com/111742726/190472939-62bf0567-bc2e-4473-9b7b-da272c252acf.png)
+
+# Buka Web jenkins 
+
+ * Create a job **Masukan nama >> pilih Pipiline**
+
+![2](https://user-images.githubusercontent.com/111742726/190477719-16b94692-a217-4620-86d4-44dde890c0cd.png)
+
+ * Ceklist pada github hook
+
+![3](https://user-images.githubusercontent.com/111742726/190478101-e56615fc-517d-4804-9bdd-33ead6fd78d6.png)
+
+ * Definition pilih **pipeline script from SCM >> git**
+
+![4](https://user-images.githubusercontent.com/111742726/190478552-f7372ad5-854b-429e-8a6d-ba1966452f07.png)
+
+ * Save & Build now 
+
+![6](https://user-images.githubusercontent.com/111742726/190478707-6496fe5f-10af-4a95-bc79-2278ac9dfde2.png)
+
 
