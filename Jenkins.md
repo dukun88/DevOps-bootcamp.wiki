@@ -20,7 +20,9 @@
         sudo apt-get update
         sudo apt-get install jenkins
        
-## Install di Docker
+## On Docker
+
+# Install dengan Run
 
        docker run -p 8080:8080 -p 50000:50000 -v jenkins_home:/var/jenkins_home jenkins/jenkins:lts-jdk11
 
@@ -28,7 +30,18 @@
 
        docker logs <idcontainersjenkins>
 
+# Install dengan Compose
+
+       sudo nano docker-compose.ymal
+
+![1](https://user-images.githubusercontent.com/111742726/190335130-6042e139-6d5d-4673-9556-92fdefadb317.png)
+
+* Lihat Log untuk mendapat admin password
+
+       docker logs <idcontainersjenkins>
+
 # Setup Jenkins
 
-* Buka jenkins pada browser dengan port 50000
+* Buka jenkins pada browser dengan port 8080
+
 
