@@ -183,3 +183,31 @@
 ![login](https://user-images.githubusercontent.com/111742726/189944120-f2f016db-44ae-4a7a-be75-dafdc57a4066.png)
 
 ![das](https://user-images.githubusercontent.com/111742726/189944164-ab911661-afe4-40c1-a30e-e92f3bb28c75.png)
+
+# Push Docker images ke Docker HUB
+
+* Masuk Atau Register Ke docker hub
+
+![1](https://user-images.githubusercontent.com/111742726/190302660-126e2f23-4e8f-4761-9f04-2e9615f2e988.png)
+
+* Login di server app yg akan kita push
+
+      docker login
+
+![2](https://user-images.githubusercontent.com/111742726/190302742-9d22284e-a90b-49ee-b57c-06582161e1e0.png)
+
+* Rubah tag images untuk push ke akun kita
+
+      docker tag <image> <user>/<image>    
+
+![3](https://user-images.githubusercontent.com/111742726/190303882-b6136252-d9be-4b85-8257-c171c1323cd8.png)
+
+* Push Ke registry
+
+      docker push <user>/<images>
+
+![4](https://user-images.githubusercontent.com/111742726/190304216-07512ab0-584c-475e-b4f1-be0d65759087.png)
+
+* Cek pada dockerhub yg sudah kita hubungkan
+
+![5](https://user-images.githubusercontent.com/111742726/190305324-fa212a93-caa7-4f83-98e4-6484ebc02bd6.png)
