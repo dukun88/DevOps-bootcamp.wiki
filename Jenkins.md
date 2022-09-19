@@ -69,7 +69,7 @@
 
 * Dan proses setup berhasil dilakukan
 
-# Install And manage Plug-in
+## Install And manage Plug-in
 
 * Masuk ke **Manage Jenkins >> Manage Plugin**
 
@@ -81,7 +81,7 @@
 
 ![03](https://user-images.githubusercontent.com/111742726/190455063-d023daa7-e67d-413f-88b1-f7993f8703cb.png)
 
-# Setup SSH key Credentials
+## Setup SSH key Credentials
 
 * Masuk ke **Manage Jenkins >> Manage Credentials**
 
@@ -97,7 +97,7 @@
 
 ![046](https://user-images.githubusercontent.com/111742726/190460841-69311751-169a-47b1-826a-ccbd7cf6acd6.png)
 
-# Menbuat script
+# Membuat script
 
 * Masuk Ke Server App
 
