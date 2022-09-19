@@ -157,4 +157,22 @@
 
 ![6](https://user-images.githubusercontent.com/111742726/190478707-6496fe5f-10af-4a95-bc79-2278ac9dfde2.png)
 
+ * Tunggu hingga proses build selesai
 
+# Github Webhooks
+
+ * Masuk kembali ke repo yg sudah dibuild pada jenkins
+
+![10](https://user-images.githubusercontent.com/111742726/190949169-a85ed72d-b676-4c8e-8040-8eee9bf541f0.png)
+
+ * Pergi ke **Setting > Webhooks > Add Webhooks**
+
+![11](https://user-images.githubusercontent.com/111742726/190949305-66a928d2-3d67-4b94-8512-18e4a7c36f68.png)
+
+ * Masukan url Jenkins Kalian pada Payload url
+
+![12](https://user-images.githubusercontent.com/111742726/190949437-4e5bdc0c-8f21-449a-b0c0-22b2aa5b49de.png)
+
+ * Add webhook dan coba Commit untuk memastikan webhook sudah berjalan 
+        
+    _Pastikan untuk reverse proxy domain terlebih dahulu_
