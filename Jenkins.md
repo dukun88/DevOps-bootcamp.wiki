@@ -22,7 +22,7 @@
        
 ## On Docker
 
-# Install dengan Run
+### Install dengan Run
 
        docker run -p 8080:8080 -p 50000:50000 -v jenkins_home:/var/jenkins_home jenkins/jenkins:lts-jdk11
 
@@ -30,7 +30,7 @@
 
        docker logs <idcontainersjenkins>
 
-# Install dengan Compose
+### Install dengan Compose
 
        sudo nano docker-compose.ymal
 
