@@ -194,61 +194,58 @@
 
 
         version: '3.8'
+        
+        volumes:
+              prometheus_data: {}
+              grafana_data: {}
+        service:
 
-
+          nodeexporter:
+           image: prom/node-exporter:latest
+           container_name: nodeexporter
            volumes:
-             prometheus_data: {}
-             grafana_data: {}
+           - /proc:/host/proc:ro
+           - /sys:/host/sys:ro
+           - /:/rootfs:ro
+           command:
+           - '--path.procfs=/host/proc'
+           - '--path.rootfs=/rootfs'
+           - '--path.sysfs=/host/sys'
+           - '--collector.filesystem.ignored-mount-points=^/(sys|proc|dev|host|etc)($$|/)'
+           restart: unless-stopped
+           expose:
+           - 9100
 
-           services:
-             node-exporter:
-               image: prom/node-exporter:latest
-               container_name: node-exporter
-               restart: unless-stopped
-               volumes:
-                  - /proc:/host/proc:ro
-                  - /sys:/host/sys:ro
-                  - /:/rootfs:ro
-               command:
-                  - '--path.procfs=/host/proc'
-                  - '--path.rootfs=/rootfs'
-                  - '--path.sysfs=/host/sys'
-                  - '--collector.filesystem.mount-points-exclude=^/(sys|proc|dev|host|etc)($$|/)'
-               expose:
-                  - 9100
-       
-             prometheus:
-               image: prom/prometheus:latest
-               container_name: prometheus
-               restart: unless-stopped
-               volumes:
-                - ./prometheus.yml:/etc/prometheus/prometheus.yml
-                - prometheus_data:/prometheus
-               command:
-                - '--config.file=/etc/prometheus/prometheus.yml'
-                - '--storage.tsdb.path=/prometheus'
-                - '--web.console.libraries=/etc/prometheus/console_libraries'
-                - '--web.console.templates=/etc/prometheus/consoles'
-                - '--web.enable-lifecycle'
-               expose:
-                - 9090
-               networks:
-                - monitoring
-  
-             grafana:
-               image: grafana/grafana
-               container_name: grafana
-               restart: unless-stopped
-               volumes:
-                - grafana_data:/var/lib/grafana
-                - ./grafana/provisioning/:/etc/grafana/provisioning/
-               env_file:
-                - ./grafana/config.monitoring
-               ports:
-                - 3000:3000
-               depends_on:
-                - prometheus
+          prometheus:
+           image: prom/prometheus:latest
+           container_name: prometheus
+           volumes:
+           - ./prometheus:/etc/prometheus
+           - prometheus_data:/prometheus
+           command:
+           - '--config.file=/etc/prometheus/prometheus.yml'
+           - '--storage.tsdb.path=/prometheus'
+           - '--web.console.libraries=/etc/prometheus/console_libraries'
+           - '--web.console.templates=/etc/prometheus/consoles'
+           - '--storage.tsdb.retention.time=200h'
+           - '--web.enable-lifecycle'
+           restart: unless-stopped
+           expose:
+           - 9090
 
+           grafana:
+          image: grafana/grafana:latest
+          container_name: grafana
+          volumes:
+          - grafana_data:/var/lib/grafana
+          - ./grafana/provisioning:/etc/grafana/provisioning
+         environment:
+         - GF_SECURITY_ADMIN_USER=admin
+         - GF_SECURITY_ADMIN_PASSWORD=admin
+         - GF_USERS_ALLOW_SIGN_UP=false
+         restart: unless-stopped
+         expose:
+         - 3000
 
 
 * Buat File config Prometheus
@@ -276,7 +273,7 @@
 
 * Buat file Env untuk Grafana
 
-          sudo nano /grafana/config.monitoring
+          sudo nano /grafana/config
 
           GF_SECURITY_ADMIN_USER=<user>
           GF_SECURITY_ADMIN_PASSWORD=<YourPass>
