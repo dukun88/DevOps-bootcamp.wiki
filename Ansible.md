@@ -127,40 +127,63 @@
 * Buat File Docker compose
 
          touch monitoring-compose.yaml
-        
-![16](https://user-images.githubusercontent.com/111742726/191280678-a58abf47-7386-42e9-a0b5-43859e6fd790.png)
-![16 1](https://user-images.githubusercontent.com/111742726/191280697-37c06eed-5b53-4c1b-a9ed-c062a48d1971.png)
+
+![16](https://user-images.githubusercontent.com/111742726/191340453-42843ec1-7eb0-46ce-b731-c44f1bd5658e.png)
 
 * Buat folder dan file config promotheus
 
          mkdir promotheus
          cd promotheus && touch promotheus.yml
 
-![prometheus](https://user-images.githubusercontent.com/111742726/191305076-24f4ae4e-bee2-42a2-881e-626e0bac25dd.png)
+![17 1](https://user-images.githubusercontent.com/111742726/191341809-77ad1fbc-2c31-4b8f-a60a-dda31c735b26.png)
 
-* Buat folder dan file env grafana
+* Buat folder dan file datasource grafana
 
          mkdir grafana
-         cd grafana && touch config.monitoring
-   
-![grafana](https://user-images.githubusercontent.com/111742726/191303076-85a2ae05-833e-4707-9a77-06876984a7d7.png)
+         cd grafana && mkdir provosioning
+         cd provosioning && touch datasource
+
+![17](https://user-images.githubusercontent.com/111742726/191341417-83c6d933-4a14-4da1-aea3-6809e7ef24d0.png)
 
 * Buat File ansible-playbook untuk menjalankan docker compose 
 
           touch prometheus-grafana.yaml
 
-![17](https://user-images.githubusercontent.com/111742726/191281049-77d33839-905e-4011-9ab5-ebf55139654a.png)
-![17 1](https://user-images.githubusercontent.com/111742726/191281082-b24c277d-0ddc-4666-b6f6-8c19d8cfc870.png)
+![18](https://user-images.githubusercontent.com/111742726/191342187-6cb22ce4-e2a8-44ad-aae1-f8045fb6d58a.png)
 
 * Jalankan mengguanakan ansible-playbook
 
           ansible-playbook prometheus-grafana.yaml
 
-![18](https://user-images.githubusercontent.com/111742726/191281517-07dd2d98-7ae7-418d-a50b-0b7351031abf.png)
+![19](https://user-images.githubusercontent.com/111742726/191342311-04f5b323-439d-410c-9e5c-b5fc834a4d97.png)
 
 * Coba buka di browser
 
   _nodeexporter= ip:9100_
-  _prometheus= ip:9090_
+  _prometheus= ip:9000_
   _grafana= ip:3000_
+
+![112](https://user-images.githubusercontent.com/111742726/191342413-44af4833-7111-4964-83d3-e868817b9d5f.png)
+![111](https://user-images.githubusercontent.com/111742726/191342427-6ae88c43-bc3c-418c-b45f-8b0ed060a28e.png)
+![113](https://user-images.githubusercontent.com/111742726/191342436-e0d5c54e-ef90-4c9e-99d4-c3f7f0f42696.png)
+
+# Setup Prometheus grafana
+
+* tambah kan data source **configuration > add data source > prometheus**
+
+![20](https://user-images.githubusercontent.com/111742726/191343399-7083095b-72e2-44ea-9293-64978d362430.png)
+
+* Masukan ip dari prometheus > Create
+  
+* Tambah Dashboard **Dashboard > import**
+
+![21](https://user-images.githubusercontent.com/111742726/191344524-94edfad5-b7d5-4153-a08f-46b7b66c0297.png)
+
+* Cari Dashboad untuk monitoring docker 
+
+  [Grafana Dashboad](https://grafana.com/grafana/dashboards/)
+
+![21](https://user-images.githubusercontent.com/111742726/191344910-2ce488f9-fa89-4173-909a-c4645ae2991d.png)
+
+* Copy id > Paste pada kolom import form grafana.com > load
 
