@@ -213,7 +213,7 @@
 
         touch reverse-proxy.yaml
 
-![Uploading 9.png…]()
+![9](https://user-images.githubusercontent.com/111742726/191564180-9d1d26f9-6487-4dfd-b8d0-5cc4d23523bf.png)
 ![10](https://user-images.githubusercontent.com/111742726/191562326-7b7901d6-a481-4264-b736-5a5c5fdd1277.png)
 
 * Jalankan dengan ansible-playbook
@@ -229,8 +229,8 @@
     - dashboard.alfredo.studentdumbways.my.id  (grafana)
 
 <img width="800" alt="d" src="https://user-images.githubusercontent.com/111742726/191563529-d1bc63a2-d6a4-4713-8b71-3e51aab73482.png">
-<img width="600" alt="d" src="https://user-images.githubusercontent.com/111742726/191563548-deb31688-d251-4eb9-9cbe-42e995394629.png">
-<img width="600" alt="d" src="https://user-images.githubusercontent.com/111742726/191563560-95d591f9-da6e-4d8e-b4aa-9f491ba09b1f.png">
+<img width="800" alt="d" src="https://user-images.githubusercontent.com/111742726/191563548-deb31688-d251-4eb9-9cbe-42e995394629.png">
+<img width="800" alt="d" src="https://user-images.githubusercontent.com/111742726/191563560-95d591f9-da6e-4d8e-b4aa-9f491ba09b1f.png">
 
 
 
