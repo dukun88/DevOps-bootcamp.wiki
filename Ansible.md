@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/111742726/191179512-b8c78e68-75fc-49f8-8183-68fb1cde92ee.png)
+<img width="600" alt="d" src="https://user-images.githubusercontent.com/111742726/191179512-b8c78e68-75fc-49f8-8183-68fb1cde92ee.png">
 
 # Cara Kerja
 
@@ -228,9 +228,9 @@
     - prom.alfredo.studentdumbways.my.id (promehteus)
     - dashboard.alfredo.studentdumbways.my.id  (grafana)
 
-![12](https://user-images.githubusercontent.com/111742726/191563529-d1bc63a2-d6a4-4713-8b71-3e51aab73482.png)
-![13](https://user-images.githubusercontent.com/111742726/191563548-deb31688-d251-4eb9-9cbe-42e995394629.png)
-![14](https://user-images.githubusercontent.com/111742726/191563560-95d591f9-da6e-4d8e-b4aa-9f491ba09b1f.png)
+<img width="800" alt="d" src="https://user-images.githubusercontent.com/111742726/191563529-d1bc63a2-d6a4-4713-8b71-3e51aab73482.png">
+<img width="600" alt="d" src="https://user-images.githubusercontent.com/111742726/191563548-deb31688-d251-4eb9-9cbe-42e995394629.png">
+<img width="600" alt="d" src="https://user-images.githubusercontent.com/111742726/191563560-95d591f9-da6e-4d8e-b4aa-9f491ba09b1f.png">
 
 
 
