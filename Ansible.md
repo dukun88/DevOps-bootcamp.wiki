@@ -207,6 +207,31 @@
 ![7](https://user-images.githubusercontent.com/111742726/191556936-375b8d97-4620-45d5-8564-192575899963.png)
 ![8](https://user-images.githubusercontent.com/111742726/191556949-dbe9baee-6d79-4092-85c3-37fc4429b1e4.png)
 
+# Reverse proxy 
 
-  
+* buat file reverse proxy
+
+        touch reverse-proxy.yaml
+
+![Uploading 9.png…]()
+![10](https://user-images.githubusercontent.com/111742726/191562326-7b7901d6-a481-4264-b736-5a5c5fdd1277.png)
+
+* Jalankan dengan ansible-playbook
+
+        ansible-playbook reverse-proxy.yaml
+
+![11](https://user-images.githubusercontent.com/111742726/191562676-44d2fd66-193d-4f49-8c71-c0e71cafc3a7.png)
+
+* Buka dibrowser dengan domain 
+
+    - exportter.alfredo.studentdumbways.my.id (node exporter)
+    - prom.alfredo.studentdumbways.my.id (promehteus)
+    - dashboard.alfredo.studentdumbways.my.id  (grafana)
+
+![12](https://user-images.githubusercontent.com/111742726/191563529-d1bc63a2-d6a4-4713-8b71-3e51aab73482.png)
+![13](https://user-images.githubusercontent.com/111742726/191563548-deb31688-d251-4eb9-9cbe-42e995394629.png)
+![14](https://user-images.githubusercontent.com/111742726/191563560-95d591f9-da6e-4d8e-b4aa-9f491ba09b1f.png)
+
+
+
 
