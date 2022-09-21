@@ -167,23 +167,46 @@
 ![111](https://user-images.githubusercontent.com/111742726/191342427-6ae88c43-bc3c-418c-b45f-8b0ed060a28e.png)
 ![113](https://user-images.githubusercontent.com/111742726/191342436-e0d5c54e-ef90-4c9e-99d4-c3f7f0f42696.png)
 
-# Setup Prometheus grafana
+## Monitoring Container 
 
 * tambah kan data source **configuration > add data source > prometheus**
 
 ![20](https://user-images.githubusercontent.com/111742726/191343399-7083095b-72e2-44ea-9293-64978d362430.png)
 
 * Masukan ip dari prometheus > Create
+
+* Buat file untuk get metric
+
+       sudo nano /etc/docker/daemon.json
+
+![2](https://user-images.githubusercontent.com/111742726/191555929-6aec3514-2594-4f6a-8eb1-2d923d8c4616.png)
+
+* Masukan Port docker ke prometheus.yaml
+
+       sudo nano /prometheus/prometheus.yaml
+
+![3](https://user-images.githubusercontent.com/111742726/191556116-12bed884-e6fb-480d-9375-5e9864499a2a.png)
+
+* Cek pada halaman prometheus
+
+    **Status > Targets**
+
+![4](https://user-images.githubusercontent.com/111742726/191556338-8fe84d21-9751-4005-b71e-9af37e73c6df.png)
+![5](https://user-images.githubusercontent.com/111742726/191556406-ed864213-d5f3-441b-9b8d-ca908bb36d63.png)
+
+* Masuk ke halaman grafana dan buat dashboard
+
+    **Dashboard > + New Dashboarg**
+
+![6](https://user-images.githubusercontent.com/111742726/191556754-25173504-e3a9-4d94-84eb-8374ea84b1b4.png)
+
+* Tambah beberapa panel yg di butuhkan
+
+    **Add new panel**
+
+![7](https://user-images.githubusercontent.com/111742726/191556936-375b8d97-4620-45d5-8564-192575899963.png)
+![8](https://user-images.githubusercontent.com/111742726/191556949-dbe9baee-6d79-4092-85c3-37fc4429b1e4.png)
+
+
   
-* Tambah Dashboard **Dashboard > import**
-
-![21](https://user-images.githubusercontent.com/111742726/191344524-94edfad5-b7d5-4153-a08f-46b7b66c0297.png)
-
-* Cari Dashboad untuk monitoring docker 
-
-  [Grafana Dashboad](https://grafana.com/grafana/dashboards/)
-
-![21](https://user-images.githubusercontent.com/111742726/191344910-2ce488f9-fa89-4173-909a-c4645ae2991d.png)
-
-* Copy id > Paste pada kolom import form grafana.com > load
 
