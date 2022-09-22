@@ -7,11 +7,103 @@
 
 # Installasi
 
-* Masuk ke server master & set SSH juga cek server agar dapat saling ping
+* Tambah requirmen kubernetes
 
-      ssh-keygen
-      ssh-copy-id user@ip_worker
+      sudo apt install apt-transport-https curl
+      curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add
+      echo "deb https://apt.kubernetes.io/ kubernetes-xenial main" >> ~/kubernetes.list
+      sudo mv ~/kubernetes.list /etc/apt/sources.list.d
+      sudo apt update
 
-##
+* Installing kubernetes tool
 
-      
+      sudo apt-get install -y kubelet kubeadm kubectl kubernetes-cni
+
+* Disable Swap Memory
+
+      sudo swapoff -a
+
+* Setting Unique Hostnames
+
+      sudo hostnamectl set-hostname kubernetes-master(on matster)
+      sudo hostnamectl set-hostname kubernetes-worker(on worker)
+
+*  Setting Iptables, Bridged Traffic
+
+       lsmod | grep br_netfilter
+       sudo modprobe br_netfilter
+       sudo sysctl net.bridge.bridge-nf-call-iptables=1
+
+* Ubah Docker Cgroup Driver
+
+      sudo mkdir /etc/docker
+      cat <<EOF | sudo tee /etc/docker/daemon.json
+      { "exec-opts": ["native.cgroupdriver=systemd"],
+      "log-driver": "json-file",
+      "log-opts":
+      { "max-size": "100m" },
+      "storage-driver": "overlay2"
+       }
+      EOF
+
+      sudo systemctl enable docker
+      sudo systemctl daemon-reload
+      sudo systemctl restart docker
+
+# Inisialisasi
+
+* Di server master
+
+       sudo kubeadm init --pod-network-cidr=10.244.0.0/16
+
+       
+
+
+       mkdir -p $HOME/.kube
+       sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config
+       sudo chown $(id -u):$(id -g) $HOME/.kube/config
+
+* Deploy Network (flanel)
+
+        sudo ufw allow 6443
+        sudo ufw allow 6443/tcp
+
+        kubectl apply -f https://raw.githubusercontent.com/coreos/flannel/master/Documentation/kube-flannel.yml
+        kubectl apply -f https://raw.githubusercontent.com/coreos/flannel/master/Documentation/k8s-manifests/kube-flannel-rbac.yml
+
+        kubectl get pods --all-namespaces
+
+*  View the health of the components
+
+         kubectl get componentstatus 
+         or
+         kubectl get cs
+
+* Joining Worker Nodes
+
+         sudo kubeadm join
+
+         
+
+         kubectl get nodes
+
+
+
+# Deploy Application
+
+## Nginx
+
+* Kubernetes deployment
+
+         kubectl create deployment nginx --image=nginx
+         kubectl describe deployment nginx
+
+* Buat nginx service 
+
+         kubectl create service nodeport nginx --tcp=80:80
+         kubectl get svc
+
+* Buka dibrowser dengan port yg tersedia
+
+
+
