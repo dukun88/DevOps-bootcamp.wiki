@@ -54,7 +54,7 @@
 
 * Di server master
 
-       sudo kubeadm init --pod-network-cidr=10.244.0.0/16
+       sudo kubeadm init --pod-network-cidr=172.18.0.0/16 --ignore-preflight-errors=all --apiserver-advertise-address <ipmaster>
 
        
 
