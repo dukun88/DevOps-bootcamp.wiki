@@ -40,30 +40,9 @@
 
        sudo sysctl --system
 
-* Installing Container runtime (CRI-O)
-
-        sudo su -
-        OS="xUbuntu_20.04"
-        VERSION=1.23
-        echo "deb https://download.opensuse.org/repositories/devel:/kubic:/libcontainers:/stable/$OS/ /" > 
-        /etc/apt/sources.list.d/devel:kubic:libcontainers:stable.list
-        echo "deb http://download.opensuse.org/repositories/devel:/kubic:/libcontainers:/stable:/cri-o:/$VERSION/$OS/ /" > 
-        /etc/apt/sources.list.d/devel:kubic:libcontainers:stable:cri-o:$VERSION.list
-        curl -L https://download.opensuse.org/repositories/devel:kubic:libcontainers:stable:cri-o:$VERSION/$OS/Release.key | apt-key add -
-        curl -L https://download.opensuse.org/repositories/devel:/kubic:/libcontainers:/stable/$OS/Release.key | apt-key add -
-
-        sudo apt update
-        sudo apt install cri-o cri-o-runc
-
-        sudo sed -i 's/10.85.0.0/192.168.0.0/g' /etc/cni/net.d/100-crio-bridge.conf
-        sudo systemctl daemon-reload
-        sudo systemctl restart crio
-        sudo systemctl enable crio
-        sudo systemctl status crio
-
 * Ubah Docker Cgroup Driver
 
-      sudo mkdir /etc/docker
+      sudo su -
       cat <<EOF | sudo tee /etc/docker/daemon.json
       { "exec-opts": ["native.cgroupdriver=systemd"],
       "log-driver": "json-file",
@@ -73,6 +52,7 @@
        }
       EOF
 
+      mkdir -p /etc/systemd/system/docker.service.d
       sudo systemctl enable docker
       sudo systemctl daemon-reload
       sudo systemctl restart docker
@@ -81,12 +61,11 @@
 
 * Pulling images
 
-      sudo kubeadm config images pull --cri-socket unix:///var/run/crio/crio.sock
+      sudo kubeadm config images pull 
 
 * Di server master
 
-       sudo kubeadm init --pod-network-cidr=172.18.0.0/16 --ignore-preflight-errors=all \
-       --cri-socket unix:///var/run/crio/crio.sock --apiserver-advertise-address <ipmaster>
+       sudo kubeadm init --pod-network-cidr=172.18.0.0/16 --ignore-preflight-errors=all --apiserver-advertise-address <ipmaster>
 
        
 
