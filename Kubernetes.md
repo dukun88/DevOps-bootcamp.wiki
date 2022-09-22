@@ -32,31 +32,72 @@
 
 ![3](https://user-images.githubusercontent.com/111742726/191678057-f7f2b46b-edd0-494e-955c-25b371a23ed8.png)
 
-## Kubernetes setup
+## Kubernets setup
 
-* Add Apt repository
+* Install kubernetes
 
+      sudo su
+
+      swapoff -a; sed -i '/swap/d' /etc/fstab
+
+      cat >>/etc/sysctl.d/kubernetes.conf<<EOF
+
+      net.bridge.bridge-nf-call-ip6tables = 1
+
+      net.bridge.bridge-nf-call-iptables = 1
+
+      EOF
+
+      sysctl --system
+
+* Setup docker 
+
+      sudo usermod -aG docker <user>
+  
+      cat <<EOF | sudo tee /etc/docker/daemon.json
       {
-        curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | apt-key add -
-        echo "deb https://apt.kubernetes.io/ kubernetes-xenial main" > /etc/apt/sources.list.d/kubernetes.list
+      "exec-opts": ["native.cgroupdriver=systemd"],
+      "log-driver": "json-file",
+      "log-opts": {
+      "max-size": "100m"
+        },
+      "storage-driver": "overlay2"
        }
+       EOF
 
-* Install kubeadm kubelet kubectl
+       sudo systemctl enable docker
+       sudo systemctl daemon-reload
+       sudo systemctl restart docker
 
+* Install kubelet, kubeadm, kubectl
 
-        apt update && apt install -y kubeadm=1.18.5-00 kubelet=1.18.5-00 kubectl=1.18.5-00
+       sudo apt -y install curl apt-transport-https
+       curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -
+       echo "deb https://apt.kubernetes.io/ kubernetes-xenial main" | sudo tee /etc/apt/sources.list.d/kubernetes.list
+       sudo apt update -y; sudo apt -y install kubelet kubeadm kubectl
 
-       {
-        mknod /dev/kmsg c 1 11
-        echo '#!/bin/sh -e' >> /etc/rc.local
-        echo 'mknod /dev/kmsg c 1 11' >> /etc/rc.local
-        chmod +x /etc/rc.local
-       }
+       kubelet --version && kubeadm --version
+
 
 # Inisialisasi 
 
-* Master Server
+* Masuk ke Server Master
 
-       sudo su -
+       sudo kubeadm init --pod-network-cidr=172.18.0.0/16 \
+       --apiserver-advertise-address=<ipmaster> 
 
-       kubeadm init --apiserver-advertise-address=<your ip> --pod-network-cidr=192.168.0.0/16  --ignore-preflight-errors=all
+* Start cluster dengan user non root
+
+       mkdir -p $HOME/.kube
+       sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config
+       sudo chown $(id -u):$(id -g) $HOME/.kube/config
+
+* Install Weave net
+
+       kubectl apply -f "https://cloud.weave.works/k8s/net?k8s-version= \
+       $(kubectl version | base64 | tr -d '\n' }"
+
+* Cek Nodes
+
+       kubectl get nodes
+
