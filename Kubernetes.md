@@ -109,7 +109,7 @@
 
 ![8](https://user-images.githubusercontent.com/111742726/191887392-6c48dfcf-5bdb-4871-8432-6e8d002ef936.png)
 
-* Joining Worker Nodes
+* Joining Worker Nodes (_lakukan tahap penginstallan terlebih dahulu_)
 
          sudo su
          kubeadm join <ipmaster>:6443 --token rbn1lw.sr0p25nl25g4p1nk \
