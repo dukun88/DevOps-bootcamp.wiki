@@ -81,10 +81,10 @@
 
 * Di server master
 
-       sudo kubeadm init --pod-network-cidr=172.18.0.0/16 --ignore-preflight-errors=all --apiserver-advertise-address <ipmaster>
+       sudo kubeadm init --pod-network-cidr=192.168.0.0/16 --ignore-preflight-errors=all --apiserver-advertise-address <ipmaster>
 
-![5](https://user-images.githubusercontent.com/111742726/191887211-79f984cb-dff1-4d0c-993a-6fefcce9d400.png)
- 
+![5](https://user-images.githubusercontent.com/111742726/191901857-3d8ef363-4f90-4d1a-8759-67f114639b0b.png)
+
        mkdir -p $HOME/.kube
        sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config
        sudo chown $(id -u):$(id -g) $HOME/.kube/config
@@ -94,12 +94,14 @@
         sudo ufw allow 6443
         sudo ufw allow 6443/tcp
 
-        kubectl apply -f https://raw.githubusercontent.com/coreos/flannel/master/Documentation/kube-flannel.yml
-        kubectl apply -f https://raw.githubusercontent.com/coreos/flannel/master/Documentation/k8s-manifests/kube-flannel-rbac.yml
+        kubectl create -f https://raw.githubusercontent.com/projectcalico/calico/v3.24.1/manifests/tigera-operator.yaml
+        kubectl create -f https://raw.githubusercontent.com/projectcalico/calico/v3.24.1/manifests/custom-resources.yaml
 
-![6](https://user-images.githubusercontent.com/111742726/191887272-809e5c8c-82f8-444a-bd5c-f34e29aebac1.png)
+![6](https://user-images.githubusercontent.com/111742726/191903491-bd7d2db9-d684-4b7a-a55a-ee20632f9e88.png)
 
         kubectl get pods --all-namespaces
+
+![6 5](https://user-images.githubusercontent.com/111742726/191904043-6c406069-18b7-4df5-863b-028c5c0b2471.png)
 
 *  View the health of the components
 
