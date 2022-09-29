@@ -128,7 +128,7 @@
            ansible-playbook docker.yaml
 
 
-#2. Clone , Setup Database and Deploy App
+# 2. Clone , Setup Database and Deploy App
 
 ### Clone, Remote, and Push 3 branch
 
@@ -908,3 +908,53 @@ _Copy administrator password_
 
 ![52](https://user-images.githubusercontent.com/111742726/193002078-25f629e8-acac-458d-ae9c-d4eb9f033d9c.png)
 
+### Deployment Frontend App Using Publish Over SSH
+
+* Install plugin Publish Over SSH
+
+![54](https://user-images.githubusercontent.com/111742726/193022026-8220647c-1c5f-4e5a-bf83-522d059ec793.png)
+
+* Wait until plugin installed
+
+![55](https://user-images.githubusercontent.com/111742726/193022083-f379ca46-9d97-43f5-b79d-4424a4b7767d.png)
+
+* Config Plugin **Manage Jenkins > Configure System**
+
+![53 1](https://user-images.githubusercontent.com/111742726/193023534-4ef0f8ce-9778-494c-95b0-5e90c10ad0a2.png)
+![53 11](https://user-images.githubusercontent.com/111742726/193023794-be51a0c7-561d-4ab6-8073-63c4c248a908.png)
+
+* **New item** Select Freestyle Project
+ 
+![16](https://user-images.githubusercontent.com/111742726/193022341-2b631c0f-6e15-415c-b8c1-d2fdb28b9469.png)
+
+* Select git on Source Code Management and add Url Repo
+
+![17](https://user-images.githubusercontent.com/111742726/193023934-03c1bd95-2ee9-427e-91c2-c8555c6d9fe5.png)
+
+* Select Send build artifacts over SSH on Post-Build Actions
+
+![57](https://user-images.githubusercontent.com/111742726/193030977-ce8f21a4-423d-4b76-99c6-94db45b319ea.png)
+
+* Click Build now 
+
+* Add Webhook on Github
+
+![20](https://user-images.githubusercontent.com/111742726/193034356-28766f4e-e127-4a1e-ba21-1e0ca0fc791b.png)
+
+# 7. Setup Monitoring
+
+* Check Metrics on Promotheus
+
+![21](https://user-images.githubusercontent.com/111742726/193035031-3d8f9d1f-3421-4471-97c2-a44ca7e432a5.png)
+
+* Open Dashboard Grafana and Config data source
+
+    **Configuration > Add Data source > Prometheus**
+
+![22](https://user-images.githubusercontent.com/111742726/193036044-628eb9fe-588a-4489-a852-31277122246d.png)
+
+* Config with URL and Auth
+
+![23](https://user-images.githubusercontent.com/111742726/193036015-c03e84a6-4805-4594-92cd-bc5ec3813774.png)
+
+_Save and test_
